@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    width: 100%;
+    height: 50px;
+    background:linear-gradient(#FFFFFF,#0007120A 4%); 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.namelogo{
+    width: 50%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+}
+.contant{
+    height: auto;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.contant a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.contant a img{
+ width: 20px;
+ height: 20px;
+}
+.contant a h4{
+    font-size: 12px;
+    color: black;   
+}
+.hero-section{
+    width: 100%;
+    height: 700px;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-attachment: fixed;
+}
+.hero-section .section-1{
+    width: 25%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:space-evenly;
+}
+.hero-section .section-2{
+    width: 40%;
+    height: 100%;
+}
+.hero-section .section-3{
+    width: 25%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:space-evenly;
+}
+.hero-section .section-3 button {
+  height: 4em;
+  width: 15em;
+  border: none;
+  border-radius: 40px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.hero-section .section-3 button span {
+  z-index: 1;
+  display: inline-block;
+  background-color: black;
+  height: 3em;
+  width: 11.5em;
+  border-radius: 25px;
+  color: #fff;
+  line-height: 55px;
+  font-size: 18px;
+  letter-spacing: 3px;
+  transition: all 0.5s;
+}
+
+.hero-section .section-3 button .container {
+  z-index: -1;
+  width: 0;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  transform: translateY(-50px);
+  transition: all 0.4s;
+}
+
+.hero-section .section-3 button .container svg {
+  padding: 0 10px;
+}
+
+.hero-section .section-3 button:hover span {
+  width: 0;
+}
+
+.hero-section .section-3 button:hover .container {
+  z-index: 2;
+  width: 100%;
+}
